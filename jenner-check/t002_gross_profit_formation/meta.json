@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_gross_profit_formation",
+  "source_file": "SAS_Program_Final_Project (1).sas",
+  "source_blob_sha": "368baf8e1ab24362dcd9eda43dedf2eee0d1bf48",
+  "source_commit": "aed1d29e3f8cf0a917ee76019848512e100f9069",
+  "notes": "Data-prep slice of the repo's main driver: fix negative-price convention, lag price, compute Gross Profit (revt - cogs) and the GPR = GP/at sort variable, merge accounting data onto returns 6-18 months later (WRDS reporting-lag convention), and drop financial-sector stocks (SIC 6000-6999). Kept the author's logic verbatim; substituted small inline mocks for the WRDS-only my.crspm_small / my.comp_big / my.msenames libnames with the same columns the script reads. Ran clean: PROC SQL, PROC SORT, PROC PRINT, PROC MEANS all completed with correct output (4 stocks survive the SIC filter with correct GPR ratios). Note: exit_code is 1, not 0 -- this is expected, documented SAS 9.4 UNIX-batch behavior (WARNING-only log -> exit 1 per the SAS Companion for UNIX Environments completion-status table), triggered by the author's own select a.*, b.* join where both stock and account carry a permno column (SAS keeps the first occurrence and logs a WARNING, not an ERROR). Verified with the sas-expert agent against SAS 9.4 docs; not a Jenner bug, so no regression test filed. Reproducible across two POSTs."
+}
