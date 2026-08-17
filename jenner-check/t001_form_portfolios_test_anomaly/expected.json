@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T21:34:01Z",
+  "_captured_run_id": "r_06f053312fd44c46bc2247cf5d7028d3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT bin_format defined (3 ranges).",
+    "NOTE: PROC RANK data=formation out=formation descending groups=5",
+    "NOTE: Table longshort created.",
+    "NOTE: PROC PRINT completed: 24 observations printed, 3 variables",
+    "NOTE: Output dataset mean_std has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

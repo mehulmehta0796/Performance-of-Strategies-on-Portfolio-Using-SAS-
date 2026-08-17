@@ -1,0 +1,114 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT bin_format defined (3 ranges).
+NOTE: DATA formation
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote formation (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA stock
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote stock (40 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA factors_monthly
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote factors_monthly (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=formation
+
+NOTE: Read 20 rows from formation.
+NOTE: Wrote formation (20 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC RANK data=formation out=formation descending groups=5
+
+
+NOTE: Read 20 rows from formation.
+NOTE: Wrote formation (20 rows, 5 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA formation
+
+
+NOTE: Read 20 rows from formation.
+NOTE: Wrote formation (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table holding created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=holding
+
+NOTE: Read 40 rows from holding.
+NOTE: Wrote holding (40 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset portfolio has 20 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Table longshort created.
+NOTE: PROC SQL statement used.
+NOTE: DATA portfolio
+
+
+NOTE: Read 20 rows from portfolio.
+NOTE: Read 4 rows from longshort.
+NOTE: Wrote portfolio (24 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table portfolio created.
+NOTE: PROC SQL statement used.
+NOTE: DATA portfolio
+
+
+NOTE: Read 24 rows from portfolio.
+NOTE: Wrote portfolio (24 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA portfolio_graph
+
+
+NOTE: Read 24 rows from portfolio.
+NOTE: Wrote portfolio_graph (24 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=portfolio_graph
+
+NOTE: PROC PRINT completed: 24 observations printed, 3 variables
+NOTE: PROC MEANS
+NOTE: Output dataset mean_std has 6 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA sharpe
+
+
+NOTE: Read 6 rows from mean_std.
+NOTE: Wrote sharpe (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=sharpe
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables

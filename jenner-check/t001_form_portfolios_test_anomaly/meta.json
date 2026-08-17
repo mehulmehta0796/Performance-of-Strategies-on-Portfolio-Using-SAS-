@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_form_portfolios_test_anomaly",
+  "source_file": "Subroutine_ Form Portfolios and Test Anomaly (2).sas",
+  "source_blob_sha": "070d2e4edb46c2cc268cb2ddad9738f767f041c8",
+  "source_commit": "aed1d29e3f8cf0a917ee76019848512e100f9069",
+  "notes": "Author Jesse Ellis's reusable portfolio-formation/anomaly-testing subroutine, %include'd by the repo's main driver. Kept the rank-into-bins / merge-holding-period / long-short / cumulative-return / Sharpe-ratio logic verbatim; swapped the WRDS-only my.factors_monthly libname for a small inline mock, and supplied mock formation/stock datasets with the same columns (permno, date, SORTVAR, portfolio_weight, ret, me, lme) the subroutine expects from the main program. Ran clean end to end: PROC RANK bins correctly, the long/short join produces bin=99, cumulative returns and Sharpe ratios compute correctly by bin. Reproducible across two POSTs."
+}

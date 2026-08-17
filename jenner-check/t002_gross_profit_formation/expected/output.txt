@@ -1,0 +1,17 @@
+                                        Gross-Profit-to-Assets formation dataset
+
+permno       date  Gross Profit    at           GPR  siccd
+ 10001  01JUL2010          1800  8000         0.225   3674
+ 10002  01JUL2010           300  2500          0.12   2836
+ 10003  01JUL2010           150  1400  0.1071428571   7372
+ 10005  01JUL2010           400  3200         0.125   5812
+
+                                 Summary statistics: Gross Profit to Total Asset Ratio
+
+                                                  The MEANS Procedure
+
+ Variable        N           Mean         Median        Std Dev        Minimum        Maximum
+ --------------------------------------------------------------------------------------------
+ gpr             4      0.1442857      0.1225000      0.0543327      0.1071429      0.2250000
+ --------------------------------------------------------------------------------------------
+

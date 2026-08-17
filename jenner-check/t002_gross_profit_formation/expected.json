@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T21:34:01Z",
+  "_captured_run_id": "r_9081a2835c804ad69c54de1a352ae34b",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote stock (10 rows, 6 columns).",
+    "NOTE: Table formation created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Variable permno already exists on file WORK.FORMATION."]}
+}
